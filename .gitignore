@@ -1,0 +1,9 @@
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Exportes de prueba
+*-ascii.*
+*-dtf-*.png
+*-maqueta.png
